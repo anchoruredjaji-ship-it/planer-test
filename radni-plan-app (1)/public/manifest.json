@@ -1,0 +1,19 @@
+{
+  "name": "Radni Plan - Lumino",
+  "short_name": "RadniPlan",
+  "description": "Aplikacija za planiranje radnog vremena u Lumino brand stilu",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#8B5CF6",
+  "background_color": "#ffffff",
+  "orientation": "any",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

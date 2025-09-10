@@ -1,0 +1,146 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 0 0% 15%;
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 15%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 15%;
+  --primary: 0 0% 8%;
+  --primary-foreground: 0 0% 98%;
+  --secondary: 0 0% 95%;
+  --secondary-foreground: 0 0% 8%;
+  --muted: 0 0% 93%;
+  --muted-foreground: 0 0% 45%;
+  --accent: 0 0% 92%;
+  --accent-foreground: 0 0% 8%;
+  --destructive: 349 89% 47%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 0 0% 90%;
+  --input: 0 0% 90%;
+  --ring: 0 0% 64%;
+  --radius: 0.625rem;
+}
+
+.dark {
+  --background: 0 0% 15%;
+  --foreground: 0 0% 98%;
+  --card: 0 0% 15%;
+  --card-foreground: 0 0% 98%;
+  --popover: 0 0% 15%;
+  --popover-foreground: 0 0% 98%;
+  --primary: 0 0% 98%;
+  --primary-foreground: 0 0% 25%;
+  --secondary: 0 0% 32%;
+  --secondary-foreground: 0 0% 98%;
+  --muted: 0 0% 32%;
+  --muted-foreground: 0 0% 64%;
+  --accent: 0 0% 32%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 0 0% 32%;
+  --input: 0 0% 32%;
+  --ring: 0 0% 45%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Lumino Brand Utilities */
+.lumino-gradient {
+  background: linear-gradient(135deg, #8B5CF6 0%, #06B6D4 100%);
+}
+
+.lumino-gradient-hover:hover {
+  background: linear-gradient(135deg, #7C3AED 0%, #0891B2 100%);
+}
+
+/* Status Utilities */
+.status-work {
+  @apply bg-status-work-light text-status-work border border-status-work;
+}
+
+.status-vacation {
+  @apply bg-status-vacation-light text-status-vacation border border-status-vacation;
+}
+
+.status-sick {
+  @apply bg-status-sick-light text-status-sick border border-status-sick;
+}
+
+.status-non-working {
+  @apply bg-status-non-working-light text-status-non-working border border-status-non-working;
+}
+
+.status-free-day {
+  @apply bg-status-free-day-light text-status-free-day border border-status-free-day;
+}
+
+/* Time input styling */
+input[type="time"] {
+  font-size: 11px;
+  padding: 2px 4px;
+  height: 28px;
+  border-radius: 6px;
+  transition: border-color 0.2s ease;
+  background-color: white;
+  border: 1px solid #d1d5db;
+}
+
+input[type="time"]:focus {
+  outline: none;
+  border-color: #8B5CF6;
+  box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.1);
+}
+
+input[type="time"]:hover {
+  border-color: #9ca3af;
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .mobile-stack {
+    @apply flex-col space-y-4;
+  }
+  
+  .mobile-full-width {
+    @apply w-full;
+  }
+  
+  .mobile-text-sm {
+    @apply text-sm;
+  }
+  
+  .mobile-hide {
+    @apply hidden;
+  }
+  
+  .mobile-show {
+    @apply block;
+  }
+}
+
+/* Touch optimizations for mobile devices */
+@media (hover: none) and (pointer: coarse) {
+  button {
+    @apply min-h-[44px] min-w-[44px];
+  }
+  
+  input, select {
+    @apply min-h-[44px];
+  }
+  
+  .grid-mobile {
+    grid-template-columns: 1fr;
+  }
+}
